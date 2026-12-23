@@ -53,7 +53,7 @@
   <text x="48" y="417" fill="#67E8F9">CI/CD</text>
   <text x="110" y="417" fill="#D9E7FF">GitHub Actions → pruebas → CodeQL → imagen → ECR → ECS</text>
   <text x="640" y="417" fill="#67E8F9">IaC</text>
-  <text x="680" y="417" fill="#D9E7FF">Terraform · entornos staging/efímero</text>
+  <text x="680" y="417" fill="#D9E7FF" textLength="272" lengthAdjust="spacingAndGlyphs">Terraform · entornos staging/efímero</text>
 </g>
 <g class="mono" font-size="13" fill="#91A0B8">
   <text x="32" y="470">mis commits ›</text>

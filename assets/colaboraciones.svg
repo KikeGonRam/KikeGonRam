@@ -53,5 +53,5 @@
 <rect class="bar" style="animation-delay:0.56s" x="560" y="422" width="300.0" height="14" rx="7" fill="url(#gb)"/>
 <text x="876" y="434" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="13" fill="#F5F7FC">17<tspan fill="#91A0B8"> / 17</tspan></text>
 <path d="M32 450H968" stroke="#131B2B"/>
-<text x="32" y="488" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="12.5" fill="#91A0B8">Repos privados del equipo de trabajo; los nombres se omiten. Más UrbanBlade: app Android (303/308) e infraestructura Terraform (44/46).</text>
+<text x="32" y="488" font-family="Consolas, SFMono-Regular, Menlo, Courier New, monospace" font-size="12.5" fill="#91A0B8" textLength="928" lengthAdjust="spacingAndGlyphs">Repos privados del equipo de trabajo; los nombres se omiten. Más UrbanBlade: app Android (322/327) e infraestructura Terraform (46/48).</text>
 </svg>
