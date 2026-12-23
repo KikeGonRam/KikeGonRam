@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 14 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  perfil:
+    name: Imagenes, alt y emojis
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python scripts/check-profile.py
+
+  enlaces:
+    name: Enlaces
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: >-
+            --no-progress --max-retries 3 --timeout 20
+            --accept 200,206,301,302,403,429,999
+            --exclude '^mailto:' --exclude 'skillicons\.dev'
+            README.md
+          fail: true

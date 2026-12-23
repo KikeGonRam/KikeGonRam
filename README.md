@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/numeros.svg" width="100%" alt="1,350 commits en UrbanBlade; 821 commits en 16 repos de trabajo en equipo; 11 certificados de Cisco y AWS; 25 repos públicos." />
+  <img src="assets/numeros.svg" width="100%" alt="1,350 commits en UrbanBlade; 821 commits en 16 repos de trabajo en equipo; 11 certificados de Cisco y AWS; 17 repos públicos." />
 </p>
 
 <p align="center">
@@ -48,6 +48,20 @@
 <p align="center">
   <img src="assets/colaboraciones.svg" width="100%" alt="Commits propios en repos de equipo: plataforma de pagos web 528 de 886, API 129 de 280, login corporativo 37 de 126, gestión empresarial 30 de 59, extractor de estados de cuenta 26 de 53, medición de tiempo remoto 22 de 31, sitio web corporativo 21 de 21, gestor de contraseñas 17 de 17." />
 </p>
+
+## Más proyectos públicos
+
+Repositorios con pruebas, CI/CD y documentación:
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [scholl-sice](https://github.com/KikeGonRam/scholl-sice) | Gestión escolar multi-escuela con paneles por rol | Laravel 12 · Inertia · Vue 3 |
+| [Workflow-Studio-OpenClaw-Ollama](https://github.com/KikeGonRam/Workflow-Studio-OpenClaw-Ollama) | IA aplicada con modelos locales, dockerizada | React · Express · Ollama |
+| [devops-pipeline-jenkins](https://github.com/KikeGonRam/devops-pipeline-jenkins) | Laboratorio de CI/CD: quality gates, staging y rollback | Jenkins · Docker · Flask |
+| [esteganograf-a](https://github.com/KikeGonRam/esteganograf-a) | Oculta archivos en imágenes, audio y PDF con cifrado | Python · AES-GCM |
+| [fotovideo-backend](https://github.com/KikeGonRam/fotovideo-backend) | API de fotos y videos con validación por contenido | FastAPI · MongoDB |
+| [evaluacion-docente-frontend](https://github.com/KikeGonRam/evaluacion-docente-frontend) | Interfaz del sistema de evaluación docente | Next.js · TypeScript |
+| [rolita](https://github.com/KikeGonRam/rolita) | Descarga música y video para escuchar sin conexión | Flutter |
 
 ## Stack
 
