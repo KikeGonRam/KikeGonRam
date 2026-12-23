@@ -28,7 +28,9 @@
 </p>
 
 **UrbanBlade**, plataforma de reservas, agenda, pagos e inventario con paneles por rol. Proyecto en equipo donde llevo API, web, Android, infraestructura y pipelines:
-[API](https://github.com/KikeGonRam/barber) · [Web](https://github.com/KikeGonRam/frontend_Urbanblade) · [Android](https://github.com/al140605/UrbanBladeMobile) · [Terraform](https://github.com/al140605/barberterraform) · [CI](https://github.com/KikeGonRam/urbanblade-ci) · [Analítica](https://github.com/KikeGonRam/spark)
+
+- **Públicos:** [Android](https://github.com/al140605/UrbanBladeMobile) · [Terraform](https://github.com/al140605/barberterraform)
+- **Privados:** [API](https://github.com/KikeGonRam/barber) · [Web](https://github.com/KikeGonRam/frontend_Urbanblade) · [CI](https://github.com/KikeGonRam/urbanblade-ci) · [Analítica](https://github.com/KikeGonRam/spark) → [**solicitar acceso**](mailto:kikeramirez160418@gmail.com?subject=Solicitud%20de%20acceso%20a%20los%20repositorios%20de%20UrbanBlade&body=Hola%2C%20Luis%3A%0D%0A%0D%0AMe%20gustar%C3%ADa%20ver%20los%20repositorios%20privados%20de%20UrbanBlade.%0D%0A%0D%0ARepositorio%3A%20%0D%0ANombre%3A%20%0D%0AUsuario%20de%20GitHub%3A%20%0D%0AMotivo%3A%20)
 
 <p align="center">
   <img src="assets/app-inicio.jpg" width="24%" alt="App Android de UrbanBlade: inicio con la próxima cita confirmada" />
