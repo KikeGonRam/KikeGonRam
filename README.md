@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="kike@dev: whoami. Luis Enrique González Ramírez, full-stack y DevOps. Trabajo en una plataforma de pagos y un portal corporativo; construyo UrbanBlade; aprendo AWS, Terraform y redes. Con la mascota Byte." />
+  <img src="assets/terminal.svg" width="100%" alt="kike@dev: whoami. Luis Enrique González Ramírez, full-stack y DevOps. Trabajo en una plataforma de pagos y un portal corporativo; construí UrbanBlade; aprendo AWS, Terraform y redes. Con la mascota Byte." />
 </p>
 
 <p align="center">
-  <img src="assets/numeros.svg" width="100%" alt="1,229 commits en UrbanBlade; 821 commits en 16 repos de trabajo en equipo; 11 certificados de Cisco y AWS; 39 repos públicos." />
+  <img src="assets/numeros.svg" width="100%" alt="1,350 commits en UrbanBlade; 821 commits en 16 repos de trabajo en equipo; 11 certificados de Cisco y AWS; 25 repos públicos." />
 </p>
 
 <p align="center">
@@ -24,10 +24,10 @@
 ## Proyectos
 
 <p align="center">
-  <a href="https://urbanblade.com.mx/"><img src="assets/urbanblade.svg" width="100%" alt="UrbanBlade: web Nuxt y app Android, CloudFront, servicios en ECS Fargate, MongoDB Atlas, Redis y Stripe; CI/CD con GitHub Actions y ECR; infraestructura con Terraform." /></a>
+  <a href="https://kikegonram.github.io/#urbanblade"><img src="assets/urbanblade.svg" width="100%" alt="UrbanBlade: web Nuxt y app Android, CloudFront, servicios en ECS Fargate, MongoDB Atlas, Redis y Stripe; CI/CD con GitHub Actions y ECR; infraestructura con Terraform. Proyecto finalizado en diciembre de 2026." /></a>
 </p>
 
-**UrbanBlade**, plataforma de reservas, agenda, pagos e inventario con paneles por rol. Proyecto en equipo donde llevo API, web, Android, infraestructura y pipelines:
+**UrbanBlade**, plataforma de reservas, agenda, pagos e inventario con paneles por rol. Proyecto en equipo donde llevé API, web, Android, infraestructura y pipelines:
 
 - **Públicos:** [Android](https://github.com/al140605/UrbanBladeMobile) · [Terraform](https://github.com/al140605/barberterraform)
 - **Privados:** [API](https://github.com/KikeGonRam/barber) · [Web](https://github.com/KikeGonRam/frontend_Urbanblade) · [CI](https://github.com/KikeGonRam/urbanblade-ci) · [Analítica](https://github.com/KikeGonRam/spark) → [**solicitar acceso**](mailto:kikeramirez160418@gmail.com?subject=Solicitud%20de%20acceso%20a%20los%20repositorios%20de%20UrbanBlade&body=Hola%2C%20Luis%3A%0D%0A%0D%0AMe%20gustar%C3%ADa%20ver%20los%20repositorios%20privados%20de%20UrbanBlade.%0D%0A%0D%0ARepositorio%3A%20%0D%0ANombre%3A%20%0D%0AUsuario%20de%20GitHub%3A%20%0D%0AMotivo%3A%20)
@@ -67,7 +67,7 @@
 
 ## Ahora mismo
 
-- Llevando UrbanBlade de staging a producción en AWS, con despliegues automatizados.
+- UrbanBlade, finalizado en diciembre de 2026 tras un año de trabajo en equipo.
 - Estudiando Ingeniería en Desarrollo y Gestión de Software en la UTVT.
 - Abierto a proyectos y vacantes de backend, full-stack o DevOps.
 

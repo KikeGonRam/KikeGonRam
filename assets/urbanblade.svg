@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-labelledby="t d">
 <title id="t">02 / UrbanBlade — arquitectura</title>
-<desc id="d">UrbanBlade: plataforma para barberías. Clientes web (Nuxt 4, PWA) y Android (Kotlin, Jetpack Compose) entran por CloudFront a servicios en AWS ECS Fargate: frontend Nuxt, API Laravel 13, chatbot con Ollama y analítica con PySpark. Datos en MongoDB Atlas y Redis; pagos con Stripe. GitHub Actions construye y publica imágenes en ECR y despliega en ECS; Terraform define la infraestructura. Commits propios: 512 web, 370 API, 303 Android, 44 Terraform.</desc>
+<desc id="d">UrbanBlade: plataforma para barberías. Clientes web (Nuxt 4, PWA) y Android (Kotlin, Jetpack Compose) entran por CloudFront a servicios en AWS ECS Fargate: frontend Nuxt, API Laravel 13, chatbot con Ollama y analítica con PySpark. Datos en MongoDB Atlas y Redis; pagos con Stripe. GitHub Actions construye y publica imágenes en ECR y despliega en ECS; Terraform define la infraestructura. Commits propios: 546 web, 436 API, 322 Android, 46 Terraform. Proyecto finalizado en diciembre de 2026.</desc>
 <style>
   .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
   .mono { font-family: Consolas, "SFMono-Regular", Menlo, "Courier New", monospace; }
@@ -57,10 +57,10 @@
 </g>
 <g class="mono" font-size="13" fill="#91A0B8">
   <text x="32" y="470">mis commits ›</text>
-  <text x="150" y="470"><tspan fill="#F5F7FC" font-weight="700">512</tspan> web</text>
-  <text x="250" y="470"><tspan fill="#F5F7FC" font-weight="700">370</tspan> API</text>
-  <text x="350" y="470"><tspan fill="#F5F7FC" font-weight="700">303</tspan> Android</text>
-  <text x="480" y="470"><tspan fill="#F5F7FC" font-weight="700">44</tspan> Terraform</text>
-  <text x="968" y="470" text-anchor="end" fill="#3986FF">urbanblade.com.mx ↗</text>
+  <text x="150" y="470"><tspan fill="#F5F7FC" font-weight="700">546</tspan> web</text>
+  <text x="250" y="470"><tspan fill="#F5F7FC" font-weight="700">436</tspan> API</text>
+  <text x="350" y="470"><tspan fill="#F5F7FC" font-weight="700">322</tspan> Android</text>
+  <text x="480" y="470"><tspan fill="#F5F7FC" font-weight="700">46</tspan> Terraform</text>
+  <text x="968" y="470" text-anchor="end" fill="#3986FF">✓ finalizado · dic 2026</text>
 </g>
 </svg>
